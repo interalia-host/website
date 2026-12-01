@@ -5,71 +5,77 @@ footer: true
 ---
 > ***Because this job requires strong German language skills, it's only published in German.***
 
-# **Wir suchen eine:n Senior Finance & Operations Manager**
+# **Wir suchen eine Projektassistenz – Finance & Operations (m/w/d)**
+
+**Schwerpunkt vorbereitende Buchhaltung & Projektassistenz**
+
+*– Du hast einen Blick für Zahlen und Details und ein Gespür für Menschen. –*
+
+**50-60 % oder 80–100 % | Remote | Bevorzugt Berlin oder Freiburg | TVöD Bund E 12, Stufe 1**
 
 ## Über interalia
 
-interalia ist eine gemeinnützige Organisation, die Initiativen und Projekte unterstützt, die sich für soziale Gerechtigkeit und strukturellen Wandel einsetzen. Als Fiscal Host bietet interalia Organisationen und Initiativen ein administratives und finanzielles Dach, damit sie sich auf ihre inhaltliche Arbeit konzentrieren können.
+interalia ist eine gemeinnützige Organisation, die Initiativen und Projekte unterstützt, die sich für soziale Gerechtigkeit und strukturellen Wandel einsetzen. Als **Fiscal Host** bieten wir ihnen ein administratives und finanzielles Dach, damit sie sich auf ihre inhaltliche Arbeit konzentrieren können.
 
-Wir arbeiten aktuell in einem 4-köpfigen Team und unterstützen weltweit Projekte in unterschiedlichen Phasen ihrer Entwicklung - von der frühen Ideenphase bis zur langfristigen institutionellen Verankerung bzw. Ausgründung. Dabei verbinden wir Fördermittelmanagement, Organisationsentwicklung und finanzstrategische Begleitung.
+Wir arbeiten aktuell in einem 4-köpfigen Team und begleiten weltweit Projekte in unterschiedlichen Phasen ihrer Entwicklung - von der frühen Ideenphase bis zur langfristigen institutionellen Verankerung bzw. Ausgründung. Dabei verbinden wir Fördermittelmanagement, Organisationsentwicklung und finanzstrategische Begleitung.
 
-Unsere wertebasierte Arbeit hat den Anspruch, nachhaltige Strukturen für Projekte und Initiativen aufzubauen und zu verstetigen.
-
-interalia arbeitet oft dort, wo Veränderung vorbereitet und möglich gemacht wird – nicht unbedingt im Rampenlicht, sondern in der zweiten Reihe. Wir verstehen unsere Rolle ähnlich wie in einem Staffellauf: Die Initiativen und Projekte tragen die Vision – wir übernehmen an Position zwei oder drei, stärken Strukturen, planen Ressourcen und sichern Infrastruktur. Und dann geben wir den Staffelstab weiter - damit Initiativen und Projekte unabhängig weiterlaufen können.
+interalia arbeitet oft dort, wo Veränderung vorbereitet und möglich gemacht wird – nicht unbedingt im Rampenlicht, sondern in der zweiten Reihe. Wir verstehen unsere Rolle wie die in einem Staffellauf: Die Initiativen und Projekte geben die Richtung vor. Wir begleiten sie ein Stück auf ihrem Weg, stärken ihnen den Rücken und schaffen die nötige Infrastruktur. Dann geben wir den Staffelstab weiter, damit sie ihren Weg eigenständig fortsetzen können.
 
 ## Über die Stelle
 
-*\- Du magst die Arbeit mit Menschen und findest Ruhe in Zahlen. -* 
+Du hast bereits mehrjährige Erfahrung in der Buchhaltung oder Projektassistenz und möchtest deine Fähigkeiten in einem sinnstiftenden Arbeitsumfeld einsetzen?
 
-In dieser Rolle sorgst du dafür, dass Initiativen und Projekte die Strukturen und Ressourcen haben, die sie für ihre Arbeit brauchen. Du übernimmst Verantwortung für ein eigenes Projektportfolio und stellst sicher, dass Finanz-, Verwaltungs- und Partnerschaftsprozesse zuverlässig funktionieren.
+In dieser Rolle unterstützt du das interalia-Team und unsere gehosteten Initiativen und Projekte bei ihren finanziellen und administrativen Abläufen. Dein Schwerpunkt liegt in der vorbereitenden Buchhaltung und der Rechnungsprüfung im Rahmen des Vier-Augen-Prinzips.
 
-Du arbeitest mit mehreren Initiativen und Projekten zusammen und begleitest sie in administrativen, finanziellen und organisatorischen Fragen. Dein Portfolio umfasst Projekte mit einem Gesamtvolumen von etwa 700.000 EUR.
+Dabei ist uns ein ausgeprägtes Serviceverständnis für unsere Projekte wichtig: Wenn beispielsweise Angaben auf einer Rechnung fehlen, weist du nicht nur darauf hin, sondern erklärst verständlich und freundlich, was benötigt wird.
 
-Du steuerst operative Abläufe – von Budget- und Reisekostenmanagement bis hin zur Vertragsgestaltung und administrativen Begleitung von Partnerschaften. Dabei sorgst du für eine klare Kommunikation mit Partner:innen und trägst dazu bei, dass Projekte und Prozesse sorgfältig, transparent und qualitativ umgesetzt werden.
+Wir sind alle selbst Zahlenmenschen und schätzen es, wenn die eigenen Arbeitsabläufe gut organisiert sind und man die Dinge im Griff hat. Gleichzeitig ist es für uns selbstverständlich, bei komplexeren Fragestellungen gemeinsam nach Lösungen zu suchen.
 
-Als Senior im Bereich Finance & Operations bringst du dich außerdem in die Weiterentwicklung unserer internen Abläufe, Systeme und Standards ein und unterstützt damit die nachhaltige Umsetzung des interalia-Portfolios.
-
-Du behältst Budgets im Blick, koordinierst finanzielle Abläufe und sorgst dafür, dass alles gut zusammenläuft. Gleichzeitig ist die Position bewusst so gestaltet, dass du viel Verantwortung übernehmen kannst ohne die rechtliche Gesamtverantwortung tragen zu müssen, beispielsweise bei Jahresabschlüssen. So entsteht ein Raum, in dem du eigenständig arbeiten und wachsen kannst, während wir dich als Team unterstützen.
+Uns ist wichtig, dass jede Person eigenständig arbeiten kann, ohne dass alles an ihr hängt. Wir teilen Wissen, unterstützen uns gegenseitig und schaffen Strukturen, in denen niemand zum Nadelöhr wird.
 
 ## Deine Aufgaben
 
-**Programmkoordination & Projektmanagement**
+**Vorbereitende Buchhaltung**
 
-* Mehrere (inter-)nationale interalia-Projekte im Tagesgeschäft eigenverantwortlich begleiten, inkl. Budgetplanung und Einhaltung von Berichtspflichten
-* Eine qualitativ hochwertige Projektumsetzung sicherstellen, inklusive Einhaltung von Programmbudgets sowie rechtlichen und vertraglichen Anforderungen
-* Mit gehosteten Initiativen und Förderpartner:innen eng zusammenarbeiten und über den gesamten Partnerschaftszyklus hinweg transparent kommunizieren
-* Zentrale Schritte im Fördermittel-Management umsetzen – z. B. Due-Diligence-Prüfungen durchführen, Fördervereinbarungen vorbereiten und mit relevanten Systemen arbeiten
+* Die laufende vorbereitende Buchhaltung mit BuchhaltungsButler bearbeiten
 
-**Partnerschaftsentwicklung & externe Koordination**
+  * Rechnungen und Zahlungen in verschiedenen Währungen bearbeiten und Zuordnung internationaler Zahlungsvorgänge
+  * Rechnungen auf Vollständigkeit, Richtigkeit und Plausibilität im Rahmen des Vier-Augen-Prinzips prüfen
+  * Export & Import verschiedener Zahlungsdienstleister in unser Buchhaltungsystem (z.B. Wise, Equals)
+* Fehlende Belege und Rechnungsinformationen nachhalten
+* Reisekostenabrechnungen und weitere projektbezogene Abrechnungsunterlagen bearbeiten
+* Unterlagen für die weiterführende Buchhaltung vorbereiten
 
-* Strategische Partnerschaften mit aufbauen und pflegen, zum Beispiel als Teil des in Gründung befindlichen EU Fiscal Hosting Network
-* interalia nach außen vertreten und unsere Arbeit Partner:innen und Förderinstitutionen klar vermitteln
+**Projektassistenz**
 
-**Finance & Operations**
+* Unsere Initiativen und Projekte bei alltäglichen buchhalterischen und administrativen Fragen unterstützen
+* Bei der Ergänzung und Korrektur von Rechnungen und Abrechnungsunterlagen Hilfestellung anbieten
+* Due Diligence Prüfungen im Rahmen von Mittelweiterleitungen nach festgelegten Kriterien
+* Das interalia-Team bei administrativen und finanziellen Aufgaben im Tagesgeschäft unterstützen
+*  Offene Vorgänge und Fristen im Blick behalten
+* Gemeinsam mit dem Team Arbeitsabläufe vereinfachen.
 
-* Die administrativen und operativen Abläufe im eigenen Projektportfolio selbständig organisieren – z. B. Budgets abstimmen, Reisekosten bearbeiten und Verträge mit Hilfe von Vorlagen selbst aufsetzen
-* Gemeinsam mit dem Team unsere operativen Prozesse verbessern und, wo sinnvoll, automatisieren
-
-*\- Viele der Initiativen, mit denen wir arbeiten, hätten ohne diese Infrastruktur keine Möglichkeit, ihre Arbeit langfristig umzusetzen. -*
+*Viele der Initiativen, mit denen wir arbeiten, hätten ohne diese Infrastruktur keine Möglichkeit, ihre Arbeit langfristig umzusetzen.*
 
 ## Über dich
 
 **Was du idealerweise mitbringst**
 
-* Du hast mehrere Jahre Berufserfahrung (> 5 Jahre) im Finanz- und/oder Administrationsbereich im gemeinnützigen Sektor.
-* Du hast bereits in operativen oder programmnahen Rollen gearbeitet und kennst dich mit Themen wie Fördermittelmanagement, Projekt- oder Portfolio-Steuerung (z. B. Arbeitspläne, Budgets und Fristen) oder organisatorischen Abläufen in Non-Profit-Strukturen aus.
-* Du hast Erfahrung in der Zusammenarbeit mit internationalen Partner:innen, Förderinstitutionen oder zivilgesellschaftlichen Organisationen.
-* Du fühlst dich in internationalen und remote organisierten Arbeitsumgebungen wohl.
-* Fließende Deutschkentnisse, sowie verhandlungssicheres Englisch
+* Idealerweise mehrjährige Berufserfahrung in der Buchhaltung, Projektassistenz oder im kaufmännischen Bereich
+* Erfahrung mit internationalen Geschäftsvorfällen, z.B. Fremdwährungsbuchungen, Auslandsrechnungen und umsatzsteuerlichen Besonderheiten wie Reverse Charge
+* Eine kaufmännische Ausbildung oder vergleichbare praktische Erfahrungen
+* Kenntnisse in der vorbereitenden Buchhaltung und den formalen Anforderungen an Rechnungen und Belege
+* Erfahrung mit digitalen Buchhaltungssystemen, idealerweise BuchhaltungsButler
+* Fließende Deutschkenntnisse in Wort und Schrift; Wir arbeiten international, daher solltest du dich auch in der Kommunikation auf Englisch wohlfühlen
 
 **Deine Arbeitsweise und Stärken**
 
-* Du arbeitest strukturiert, behältst auch bei vielen Details den Überblick und organisierst Aufgaben zuverlässig.
-* Es fällt dir leicht, mehrere Projekte und Prozesse gleichzeitig im Blick zu behalten und Prioritäten sinnvoll zu setzen.
-* Du kommunizierst klar und verständlich - schriftlich wie mündlich.
-* Du kannst operative Abläufe eigenständig koordinieren, erkennst Herausforderungen früh und findest pragmatische Lösungen.
-* Du hast ein gutes Verständnis für die Arbeit von Grassroots-Organisationen oder Interesse daran, diese Arbeitsweisen besser kennenzulernen.
-* Du arbeitest eigenständig, bringst dich aktiv ein und hast Lust, Verantwortung zu übernehmen und dich weiterzuentwickeln.
+* Du arbeitest sorgfältig, strukturiert und zuverlässig.
+* Du hast Freude an Zahlen und an der Zusammenarbeit mit Menschen.
+* Du kommunizierst freundlich und lösungsorientiert.
+* Du denkst mit und behältst auch bei mehreren parallelen Aufgaben den Überblick.
+* Du arbeitest gerne eigenständig und schätzt gleichzeitig den Austausch im Team.
+* Du interessierst dich für die Arbeit gemeinnütziger Organisationen und zivilgesellschaftlicher Initiativen.
 
 **Zusätzliche Erfahrungen**
 
@@ -77,40 +83,57 @@ Du behältst Budgets im Blick, koordinierst finanzielle Abläufe und sorgst daf�
 * Du hast in internationalen Förderstrukturen gearbeitet.
 * Du arbeitest gerne mit digitalen Tools und hast Interesse daran, Technologie zu nutzen, um Arbeitsabläufe einfacher und effizienter zu gestalten.
 
-## Weitere Informationen
+Erfahrungen im gemeinnützigen Sektor, Kenntnisse gemeinnützigkeitsspezifischer Kontenrahmen (z. B. SKR 42) sowie Erfahrungen in der projektbezogenen Buchhaltung oder im Fördermittelbereich sind von Vorteil, aber keine Voraussetzung.
 
-**Umfang und Gehalt**
+## Was wir bieten
 
-* Umfang: idealerweise 80 % (30h pro Woche).
-* Vergütung in Anlehnung an TVöD Bund E13, Stufe 4 (ca. 58.000 € für 80% brutto jährlich)
+* Eine sinnstiftende Tätigkeit in einer wertebasierten, international arbeitenden Organisation
+* Eigenständiges Arbeiten in einem kleinen Team
+* Flexible Arbeitszeiten und Remote-Arbeit
+* Vergütung in Anlehnung an TVöD Bund E 12, Stufe 1
+* 37,5 Stunden Wochenarbeitszeit bei Vollzeit
 * 30 Tage bezahlter Urlaub pro Jahr bei einer 5-Tage-Woche, 24.12. und 31.12. frei
 * Budget für Weiterbildungen und technisches Equipment
 * Zuschuss zum Deutschlandticket oder Gutschein-Äquivalent
-* Remote-Arbeit und flexible Arbeitsmodelle
-* Geplanter Start: zwischen Juli und September 2026. Ein früherer Einstieg ist ebenfalls möglich.
-* Vertragslaufzeit: 2 Jahre mit Aussicht auf Entfristung
+* Möglichkeit zur betrieblichen Altersvorsorge mit Arbeitgeberzuschuss
+* Einen auf zwei Jahre befristeten Arbeitsvertrag mit Aussicht auf Entfristung
 
-**Arbeitsort**
+## Weitere Informationen
 
-Dein Wohnort ist innerhalb von Deutschland. Unser Team arbeitet derzeit in Berlin, Freiburg und Leipzig.
+#### Zwei mögliche Arbeitszeitmodelle
 
-**Reisen**
+Wir sind bewusst offen dafür, wie wir diesen Aufgabenbereich innerhalb von interalia gestalten, und können uns zwei Modelle sehr gut vorstellen: 
 
-Bereitschaft zu gelegentlicher Reisetätigkeit. Dazu gehört die Teilnahme an persönlichen Teamtreffen, Retreats sowie projektbezogenen Reisen von interalia.
+* **Eine Person mit 80–100 % (30–37,5 Stunden pro Woche)**
+
+  oder
+* **Zwei Personen mit jeweils um die 50-60 % (18,75 -22,50 Stunden pro Woche)**, die gemeinsam ein kleines Buchhaltungsteam innerhalb von interalia bilden.
+
+Wir freuen uns ausdrücklich auch über Bewerbungen von Menschen, die eine Teilzeitstelle suchen.
+
+#### Arbeitsort
+
+Unser Team arbeitet derzeit hauptsächlich in Berlin und Freiburg. Wir bevorzugen Bewerber:innen mit Wohnort in Berlin oder Freiburg, da uns neben der Remote-Zusammenarbeit auch der regelmäßige persönliche Austausch im Arbeitsalltag wichtig ist. Bewerbungen von Menschen mit anderen Wohnorten innerhalb Deutschlands sind jedoch ebenfalls willkommen.
+
+Wir wünschen uns die Bereitschaft zu gelegentlichen Reisen, insbesondere für Teamtreffen und Retreats.
 
 ## Bewerbungsprozess
 
-Wenn du Interesse an dieser Position hast, freuen wir uns über deine Bewerbung.
+Wenn du Interesse an dieser Position hast, freuen wir uns über deine Bewerbung mit folgenden Unterlagen:
 
-Bitte sende uns folgende Unterlagen an [bewerben@interalia.host](<>) :
+* Lebenslauf
+* Kurzes Motivationsschreiben (max. 1 Seite)
+* Wenn möglich freuen wir uns über eine Referenzperson
 
-* deinen Lebenslauf
-* ein kurzes Motivationsschreiben (max. 1 Seite)
-* wenn möglich eine Referenzperson
+Teile uns gerne mit, welchen Stellenumfang du dir wünschst.
 
-**Bewerbungsfrist**: 20. April 2026
+**Bewerbung an**: [bewerben@interalia.host](mailto:bewerben@interalia.host)
 
-**Du erfüllst nicht alle Anforderungen?**
+**Bewerbungsfrist**: 3. Januar 2027
+
+**Geplanter Start**: ab dem 1. Februar 2027, flexibel nach Vereinbarung.
+
+#### Du erfüllst nicht alle Anforderungen?
 
 interalia setzt sich für ein diverses und inklusives Arbeitsumfeld ein. Wir begrüßen ausdrücklich Bewerbungen von Personen, die in Arbeitskontexten häufig unterrepräsentiert sind.
 
