@@ -3,7 +3,7 @@ title: Jobs
 navbar: false
 footer: true
 ---
-> ***Because this job requires strong German language skills, it's only published in German.***
+***Because this job requires strong German language skills, it's only published in German.***
 
 # **Wir suchen eine Projektassistenz – Finance & Operations (m/w/d)**
 
@@ -52,7 +52,7 @@ Uns ist wichtig, dass jede Person eigenständig arbeiten kann, ohne dass alles a
 * Bei der Ergänzung und Korrektur von Rechnungen und Abrechnungsunterlagen Hilfestellung anbieten
 * Due Diligence Prüfungen im Rahmen von Mittelweiterleitungen nach festgelegten Kriterien
 * Das interalia-Team bei administrativen und finanziellen Aufgaben im Tagesgeschäft unterstützen
-*  Offene Vorgänge und Fristen im Blick behalten
+* Offene Vorgänge und Fristen im Blick behalten
 * Gemeinsam mit dem Team Arbeitsabläufe vereinfachen.
 
 *Viele der Initiativen, mit denen wir arbeiten, hätten ohne diese Infrastruktur keine Möglichkeit, ihre Arbeit langfristig umzusetzen.*
