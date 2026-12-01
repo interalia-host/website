@@ -16,7 +16,7 @@ layout: null
 
 ## Über interalia
 
-interalia ist eine gemeinnützige Organisation, die Initiativen und Projekte unterstützt, die sich für soziale Gerechtigkeit und strukturellen Wandel einsetzen. Als **Fiscal Host** bieten wir ihnen ein administratives und finanzielles Dach, damit sie sich auf ihre inhaltliche Arbeit konzentrieren können.
+interalia ist eine gemeinnützige Organisation, die Initiativen und Projekte unterstützt, die sich für soziale Gerechtigkeit und strukturellen Wandel einsetzen. Als **[Fiscal Host](https://interalia.host/de/reports/what-is-fiscal-hosting/)** bieten wir ihnen ein administratives und finanzielles Dach, damit sie sich auf ihre inhaltliche Arbeit konzentrieren können.
 
 Wir arbeiten aktuell in einem 4-köpfigen Team und begleiten weltweit Projekte in unterschiedlichen Phasen ihrer Entwicklung - von der frühen Ideenphase bis zur langfristigen institutionellen Verankerung bzw. Ausgründung. Dabei verbinden wir Fördermittelmanagement, Organisationsentwicklung und finanzstrategische Begleitung.
 
