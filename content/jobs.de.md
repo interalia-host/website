@@ -130,7 +130,7 @@ Wenn du Interesse an dieser Position hast, freuen wir uns über deine Bewerbung 
 
 Teile uns gerne mit, welchen Stellenumfang du dir wünschst.
 
-**Bewerbung an**: bewerben@interalia.host
+**Bewerbung an**: [bewerben@interalia.host](mailto:bewerben@interalia.host)
 
 **Bewerbungsfrist**: 3. Januar 2027
 
@@ -140,4 +140,4 @@ Teile uns gerne mit, welchen Stellenumfang du dir wünschst.
 
 interalia setzt sich für ein diverses und inklusives Arbeitsumfeld ein. Wir begrüßen ausdrücklich Bewerbungen von Personen, die in Arbeitskontexten häufig unterrepräsentiert sind.
 
-Wir versuchen, den Bewerbungsprozess so zugänglich wie möglich zu gestalten. Wenn du Fragen hast oder Anpassungen im Bewerbungsprozess benötigst, melde dich gerne unter bewerben@interalia.host.
+Wir versuchen, den Bewerbungsprozess so zugänglich wie möglich zu gestalten. Wenn du Fragen hast oder Anpassungen im Bewerbungsprozess benötigst, melde dich gerne unter [bewerben@interalia.host](mailto:bewerben@interalia.host).
