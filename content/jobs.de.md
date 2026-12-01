@@ -6,8 +6,6 @@ navbar: false
 footer: true
 layout: null
 ---
-***Because this job requires strong German language skills, it's only published in German.***
-
 # **Wir suchen eine Projektassistenz – Finance & Operations (m/w/d)**
 
 **Schwerpunkt vorbereitende Buchhaltung & Projektassistenz**
